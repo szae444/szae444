@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <rect width="1200" height="260" fill="#0F1115"/>
+  <rect x="0" y="0" width="6" height="260" fill="#E8A33D"/>
+  <text x="72" y="86" font-family="'SF Mono', 'Courier New', Consolas, monospace" font-size="18" fill="#6B7280">// ai + software engineer</text>
+  <text x="70" y="158" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#F5F5F7">Sebastian Lazarte</text>
+  <text x="72" y="196" font-family="'SF Mono', 'Courier New', Consolas, monospace" font-size="20" fill="#E8A33D">building at the intersection of ML &amp; product</text>
+  <line x1="72" y1="222" x2="1128" y2="222" stroke="#22262F" stroke-width="1"/>
+  <text x="1128" y="246" font-family="'SF Mono', 'Courier New', Consolas, monospace" font-size="14" fill="#4B5563" text-anchor="end">github.com/szae444</text>
+</svg>
