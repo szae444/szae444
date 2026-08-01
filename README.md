@@ -50,7 +50,11 @@ Interactive presentation on the four pillars of Object-Oriented Programming.
 
 <br/>
 
-## Activity
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/szae444/szae444/main/.github/assets/activity-banner.svg" width="100%"/>
+
+</div>
 
 <div align="center">
 
