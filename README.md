@@ -48,6 +48,12 @@ Interactive presentation on the four pillars of Object-Oriented Programming.
 
 `React` `Vite` `Tailwind CSS`
 
+### [StudyPal](https://github.com/szae444/StudyPal)
+
+AI-powered study assistant — upload notes, get AI explanations, and generate quizzes and flashcards.
+
+`React` `Vite` `Firebase` `Gemini`
+
 <br/>
 
 <div align="center">
