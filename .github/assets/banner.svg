@@ -1,9 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
-  <rect width="1200" height="260" fill="#0F1115"/>
-  <rect x="0" y="0" width="6" height="260" fill="#E8A33D"/>
-  <text x="72" y="86" font-family="'SF Mono', 'Courier New', Consolas, monospace" font-size="18" fill="#6B7280">// ai + software engineer</text>
-  <text x="70" y="158" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#F5F5F7">Sebastian Lazarte</text>
-  <text x="72" y="196" font-family="'SF Mono', 'Courier New', Consolas, monospace" font-size="20" fill="#E8A33D">building at the intersection of ML &amp; product</text>
-  <line x1="72" y1="222" x2="1128" y2="222" stroke="#22262F" stroke-width="1"/>
-  <text x="1128" y="246" font-family="'SF Mono', 'Courier New', Consolas, monospace" font-size="14" fill="#4B5563" text-anchor="end">github.com/szae444</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0B0B0B"/>
+  <g stroke="#1C1C1B" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path d="M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300M960 0V300M1080 0V300"/>
+  </g>
+  <text x="82" y="54" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="1.5" fill="#8E8E8C">AI ENGINEER &amp; PRODUCT BUILDER — PHILIPPINES</text>
+  <circle cx="69" cy="49" r="4" fill="#52D273"/>
+  <g font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="96" letter-spacing="-3">
+    <text x="64" y="176" transform="translate(64 0) scale(1.45 1) translate(-64 0)" fill="none" stroke="#2A2A29" stroke-width="1.2">SEBASTIAN</text>
+    <text x="64" y="176" transform="translate(64 0) scale(1.3 1) translate(-64 0)" fill="none" stroke="#3A3A38" stroke-width="1.2">SEBASTIAN</text>
+    <text x="64" y="176" transform="translate(64 0) scale(1.15 1) translate(-64 0)" fill="none" stroke="#555553" stroke-width="1.2">SEBASTIAN</text>
+    <text x="64" y="176" fill="#F3F3F1">SEBASTIAN</text>
+    <text x="64" y="256" transform="translate(64 0) scale(1.45 1) translate(-64 0)" fill="none" stroke="#2A2A29" stroke-width="1.2">LAZARTE</text>
+    <text x="64" y="256" transform="translate(64 0) scale(1.3 1) translate(-64 0)" fill="none" stroke="#3A3A38" stroke-width="1.2">LAZARTE</text>
+    <text x="64" y="256" transform="translate(64 0) scale(1.15 1) translate(-64 0)" fill="none" stroke="#555553" stroke-width="1.2">LAZARTE</text>
+    <text x="64" y="256" fill="#F3F3F1">LAZARTE</text>
+  </g>
+  <text x="1136" y="270" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#F3F3F1">AI that works where people actually are.</text>
+  <rect x="1139" y="250" width="3" height="26" fill="#FF4A2B"/>
 </svg>
