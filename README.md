@@ -2,7 +2,7 @@
 
 <a href="https://szae444.github.io"><img src="https://raw.githubusercontent.com/szae444/szae444/main/.github/assets/banner.svg" width="100%" alt="Sebastian Lazarte, AI engineer and product builder"/></a>
 
-**[Portfolio](https://szae444.github.io)** · **[EskwelaGo](https://eskwelago.vercel.app)** · **[Email](mailto:etrazalsebastian@gmail.com)**
+**[Portfolio](https://szae444.github.io)** · **[LinkedIn](https://www.linkedin.com/in/sebastian-lazarte-32836b326)** · **[EskwelaGo](https://eskwelago.vercel.app)** · **[Email](mailto:etrazalsebastian@gmail.com)**
 
 </div>
 
@@ -22,7 +22,7 @@ I study **Artificial Intelligence Engineering at National University**, I'm head
 
 | Project | What it is |
 |---|---|
-| **[EskwelaGo](https://eskwelago.vercel.app)** · head engineer | Every Philippine scholarship, entrance exam and school in one place. 2,254 colleges and 14,749 senior high schools, Bob AI assistant with a local-model fallback, Lighthouse 100. `Next.js 16` `Firestore` `Turborepo` |
+| **[LinkedIn](https://www.linkedin.com/in/sebastian-lazarte-32836b326)** · **[EskwelaGo](https://eskwelago.vercel.app)** · head engineer | Every Philippine scholarship, entrance exam and school in one place. 2,254 colleges and 14,749 senior high schools, Bob AI assistant with a local-model fallback, Lighthouse 100. `Next.js 16` `Firestore` `Turborepo` |
 | **[Foreman](https://github.com/szae444/foreman-amd-hackathon)** · AMD Developer Hackathon | PatchCore finds the defect, Gemma 4 explains it, the manual says how to fix it. Runs CPU-only on an AMD Ryzen; 12/12 faults diagnosed in the live eval. [Live replay](https://szae444.github.io/foreman-amd-hackathon/) `PyTorch` `Gemma 4` `llama.cpp` `FastAPI` |
 | **[Tantiya](https://github.com/szae444/tantiya)** · AppBuildersPH Local AI | Offline AI damage triage for the days after a typhoon. 89% damaged-vs-not agreement, about 7 s a photo, nothing leaves the laptop. `Ollama` `gemma3:4b` `SQLite` |
 | **[StudyPal](https://github.com/szae444/StudyPal)** | Upload notes in almost any format, get reviewers, quizzes and flashcards. [Live](https://studypal-6ad75.web.app) `React` `Firebase` `Gemini API` |
